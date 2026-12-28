@@ -9,7 +9,20 @@
  * }
  */
 class Solution {
+
+    public ListNode middleNode(ListNode head) {
+        ListNode slow = head;
+        ListNode fast = head;
+
+        while(fast!=null && fast.next!=null){
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+        return slow;
+    }
     
+    /*
+    //Using Pointers:
     public static int size(ListNode head){
         int count=0;
         ListNode current = head;
@@ -31,4 +44,7 @@ class Solution {
 
         return head;
     }
+    */
+
+
 }

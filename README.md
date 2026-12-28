@@ -4,8 +4,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Database
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0197-rising-temperature](https://github.com/sonaldesai23/Leetcode-SQL-Problems/tree/master/0197-rising-temperature) |
 | [0577-employee-bonus](https://github.com/sonaldesai23/Leetcode-SQL-Problems/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/sonaldesai23/Leetcode-SQL-Problems/tree/master/0584-find-customer-referee) |
@@ -21,11 +21,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/sonaldesai23/Leetcode-SQL-Problems/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sonaldesai23/Leetcode-SQL-Problems/tree/master/1757-recyclable-and-low-fat-products) |
 ## Linked List
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/sonaldesai23/Leetcode-SQL-Problems/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Two Pointers
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/sonaldesai23/Leetcode-SQL-Problems/tree/main/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
